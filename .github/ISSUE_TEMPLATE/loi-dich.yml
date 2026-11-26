@@ -1,0 +1,42 @@
+name: Báo lỗi dịch
+description: Báo câu dịch sai, khó hiểu hoặc thuật ngữ chưa thống nhất.
+title: "[Lỗi dịch] "
+labels: ["lỗi dịch"]
+body:
+  - type: input
+    id: key
+    attributes:
+      label: Key trong global.ini
+      description: Tên key nếu bạn biết (ví dụ `ui_CIInteractionFocus`). Không biết thì để trống.
+      placeholder: ui_...
+  - type: input
+    id: vi-tri
+    attributes:
+      label: Vị trí trong game
+      description: Bạn thấy câu này ở đâu (menu, HUD, mobiGlas, nhiệm vụ...)?
+    validations:
+      required: true
+  - type: textarea
+    id: hien-tai
+    attributes:
+      label: Câu hiện tại
+      description: Câu đang hiển thị trong game (hoặc trong file).
+    validations:
+      required: true
+  - type: textarea
+    id: de-xuat
+    attributes:
+      label: Câu đề xuất
+      description: Câu bạn đề xuất thay thế, nên theo "Quy ước Lilith.txt".
+    validations:
+      required: true
+  - type: input
+    id: phien-ban
+    attributes:
+      label: Phiên bản game
+      placeholder: "4.10.3"
+  - type: textarea
+    id: anh
+    attributes:
+      label: Ảnh chụp màn hình (nếu có)
+      description: Kéo thả ảnh vào đây.
