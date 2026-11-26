@@ -4,6 +4,15 @@ Vietnamese localization for Star Citizen (`global.ini`, full diacritics).
 
 Bản Việt hoá Star Citizen, đủ dấu, dùng StarStrings của Mr.Kraken. Dịch theo quy ước Lilith, thuật ngữ thống nhất, cập nhật theo từng bản vá.
 
+## Hình ảnh trong game
+
+| | |
+|---|---|
+| ![Màn hình chính](images/man-hinh-chinh.jpg) | ![Chọn điểm hồi sinh](images/chon-diem-hoi-sinh.jpg) |
+| Màn hình chính | Vào Persistent Universe |
+| ![Nhật ký mobiGlas](images/nhat-ky-mobiglas.jpg) | ![Ủy thác mobiGlas](images/uy-thac-mobiglas.jpg) |
+| Nhật ký trên mobiGlas | Ủy thác trên mobiGlas |
+
 ## Phiên bản
 
 | File | Bản game | Số dòng chuỗi |
@@ -31,9 +40,15 @@ Do nhà phát triển game là CIG chưa đưa đầy đủ các ký tự tiến
 
 File `global(VN4.10.3).ini` đủ dấu trong repo là bản gốc dùng để biên tập; bản ít dấu trong Releases được xuất ra từ file này.
 
-## Góp ý
+## Góp ý và cộng đồng
 
-Phát hiện lỗi dịch hoặc thuật ngữ chưa hợp lý? Hãy mở một [Issue](../../issues).
+- Phát hiện lỗi dịch hoặc thuật ngữ chưa hợp lý? Bấm [báo lỗi dịch](../../issues/new/choose) và điền theo mẫu (key, câu hiện tại, câu đề xuất).
+- Tham gia Discord của **Viettel Interstellar Enterprise (VIE)** để trao đổi và nhận thông báo cập nhật: https://discord.gg/FdCfPaXqx
+
+## Ghi công
+
+- Cảm ơn **Mr.Kraken** với công cụ **StarStrings**, được dùng làm nền tảng cho bản Việt hoá này.
+- Cảm ơn các thành viên VIE đã chơi thử và góp ý.
 
 ## Giấy phép
 
