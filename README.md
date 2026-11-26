@@ -1,3 +1,5 @@
+<p align="center"><img src="images/made-by-the-community.jpg" alt="Made by the Community" width="160"></p>
+
 # Star Citizen – Bản Việt hoá (đủ dấu)
 
 Vietnamese localization for Star Citizen (`global.ini`, full diacritics).
@@ -58,4 +60,4 @@ Phần biên dịch tiếng Việt thuộc **EmiyaNP**, phát hành theo giấy 
 - **Phi thương mại:** không được dùng cho mục đích kiếm tiền.
 - **Chia sẻ tương tự:** bản phái sinh phải phát hành theo cùng giấy phép.
 
-Star Citizen, văn bản gốc tiếng Anh và các tên riêng trong game thuộc về Cloud Imperium Games. Đây là dự án cộng đồng phi chính thức.
+Star Citizen, văn bản gốc tiếng Anh và các tên riêng trong game thuộc về Cloud Imperium Games. Đây là dự án cộng đồng phi chính thức (Made by the Community), không liên kết hay được CIG xác nhận.
