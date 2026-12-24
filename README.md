@@ -28,7 +28,7 @@ Toàn bộ quy tắc dịch, thuật ngữ A–Z và cách viết hoa nằm tron
 
 ## Cài đặt (bản chơi trong game)
 
-1. Vào mục [Releases](../../releases/latest) và tải file zip bản **ít dấu** mới nhất (`SC.VN.<phiên bản>.it.dau.zip`).
+1. Vào mục [Releases](../../releases/latest) và tải file zip bản ít dấu mới nhất.
 2. Giải nén, chép thư mục `Data` và file `USER.cfg` vào thư mục `StarCitizen\LIVE\` (ghi đè nếu được hỏi).
 3. Nếu bạn đã có sẵn `USER.cfg`, chỉ cần thêm hai dòng sau vào file cũ thay vì ghi đè:
    ```
@@ -41,7 +41,7 @@ Toàn bộ quy tắc dịch, thuật ngữ A–Z và cách viết hoa nằm tron
 
 Do nhà phát triển game là CIG chưa đưa đầy đủ các ký tự tiếng Việt vào font chữ của game, tôi đã kiểm tra toàn bộ các ngôn ngữ mà game đang hỗ trợ để tìm ra phương án thay thế hiệu quả nhất. Cụ thể, bản chơi trong game được xây dựng trên nền tiếng Trung (phồn thể) vì đây là ngôn ngữ chứa nhiều ký tự tiếng Việt nhất. Những dấu mà font không có sẽ được thay bằng ký tự gần giống, nên bản trong game là bản **ít dấu**.
 
-File `global(VN5.0).ini` đủ dấu trong repo là bản gốc dùng để biên tập; bản ít dấu trong Releases được xuất ra từ file này. Releases cũng có bản đủ dấu (`SC.VN.<phiên bản>.du.dau.zip`) để đọc và góp ý, không dùng để chơi vì chữ thiếu trong font sẽ hiện thành ô vuông.
+File `global(VN5.0).ini` đủ dấu trong repo là bản gốc dùng để biên tập; bản ít dấu trong Releases được xuất ra từ file này.
 
 ## Góp ý và cộng đồng
 
