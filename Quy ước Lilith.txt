@@ -8416,7 +8416,7 @@ Các lựa chọn ngang bằng / ở phía Việt là những cách diễn đạ
 - Hacker: Tin tặc
 - Hacking: Xâm nhập
   Ngữ cảnh: Rút gọn ≤1,5 lần (chốt 26/11/2026)
-- Hand Mining: Mining thủ công
+- Hand Mining: Khai khoáng thủ công
 - Handheld Tractor Beam: Tractor Beam cầm tay
 - Handler: Điều phối
   Ngữ cảnh: (chốt 24/11/2026) | Nhãn: Điều phối; phần mềm: trình xử lý; hàng hóa: nhân viên bốc xếp; đặc vụ: người phụ trách (chốt 26/11/2026)
@@ -8724,16 +8724,16 @@ Các lựa chọn ngang bằng / ở phía Việt là những cách diễn đạ
   Ngữ cảnh: Tụ khoáng/khối chứa khoáng được khai thác, chọn theo kích thước/vật thể; không hiểu deposit là đặt cọc ở đây.
 - Miner: Thợ khai khoáng
   Ngữ cảnh: Ngoại lệ độ dài, giữ (chốt 26/11/2026)
-- Mining: Giữ nguyên
-  Ngữ cảnh: Viết 'mining' trong câu, 'Mining' đầu câu/nhãn: 'Quyền mining', 'Mining hạng nhẹ'. Miner/thợ khai khoáng giữ theo câu.
-- Mining Claim: Quyền mining
-- Mining Contract: Ủy thác mining
-- Mining Laser: Laser mining
-- Mining Module: Mô-đun mining
-- Mining Module (Active): Mô-đun mining chủ động
-- Mining Module (Passive): Mô-đun mining thụ động
-- Mining Modules: Các mô-đun mining
-- Mining Rights: Quyền mining
+- Mining: Khai khoáng
+  Ngữ cảnh: Thay cho "giữ nguyên mining" (chốt 30/12/2026). Tên riêng (Shubin Mining Facility, Benson Mining Outpost) và khối thông số tiếng Anh giữ nguyên.
+- Mining Claim: Quyền khai khoáng
+- Mining Contract: Ủy thác khai khoáng
+- Mining Laser: Laser khai khoáng
+- Mining Module: Mô-đun khai khoáng
+- Mining Module (Active): Mô-đun khai khoáng chủ động
+- Mining Module (Passive): Mô-đun khai khoáng thụ động
+- Mining Modules: Các mô-đun khai khoáng
+- Mining Rights: Quyền khai khoáng
 - Minor Injury: Chấn thương nhẹ
 - Misdemeanor: Khinh tội
 - Missile: Tên lửa
@@ -8812,7 +8812,7 @@ Các lựa chọn ngang bằng / ở phía Việt là những cách diễn đạ
   Ngữ cảnh: Đường đi quanh thiên thể; động từ bay/vào quỹ đạo dịch theo câu, giữ tên địa điểm riêng.
 - Orbital: Quỹ đạo
   Ngữ cảnh: Loại vị trí/trạm/vũ khí ngoài không gian trên quỹ đạo; tên địa điểm/model riêng giữ nguyên. | Rút gọn ≤1,5 lần (chốt 26/11/2026)
-- Orbital Mining Laser: Laser mining trên quỹ đạo
+- Orbital Mining Laser: Laser khai khoáng trên quỹ đạo
 - Orbital Sentry: Trạm gác quỹ đạo
 - Ordnance: Đạn dược
 - Ore: Quặng
@@ -9078,14 +9078,14 @@ Các lựa chọn ngang bằng / ở phía Việt là những cách diễn đạ
   Ngữ cảnh: Nhiệm vụ vận tải có yêu cầu xử lý nhanh; không tự biến thành ủy thác tấn công khi nguồn không có chiến đấu.
 - Safehouse: Nơi ẩn náu
   Ngữ cảnh: (chốt 24/11/2026)
-- Salvage: Giữ nguyên
-  Ngữ cảnh: Viết 'salvage' trong câu, 'Salvage' đầu câu/nhãn: 'Tàu Salvage', 'quyền salvage'. 'Vật liệu tổng hợp tái chế' (Recycled) không đổi.
-- Salvage claim: Quyền salvage
-- Salvage field: Bãi salvage
-- Salvage operation: Hoạt động salvage
-- Salvage rights: Quyền salvage
-- Salvage ship: Tàu salvage
-- Salvager: Thợ salvage
+- Salvage: Tái chế
+  Ngữ cảnh: Thay cho "giữ nguyên salvage" (chốt 30/12/2026): tàu tái chế, quyền tái chế, thợ tái chế. Tên riêng giữ nguyên.
+- Salvage claim: Quyền tái chế
+- Salvage field: Bãi tái chế
+- Salvage operation: Hoạt động tái chế
+- Salvage rights: Quyền tái chế
+- Salvage ship: Tàu tái chế
+- Salvager: Thợ tái chế
   Ngữ cảnh: Khi chỉ người làm nghề; khi chỉ phương tiện: tàu salvage; tên model giữ nguyên. | Rút gọn ≤1,5 lần (chốt 26/11/2026)
 - Scan: Quét
   Ngữ cảnh: Quét cảm biến/dữ liệu; quét y tế: quét/chụp quét theo thiết bị, không tự thêm loại xét nghiệm.
@@ -9248,7 +9248,7 @@ Các lựa chọn ngang bằng / ở phía Việt là những cách diễn đạ
   Ngữ cảnh: (chốt 24/11/2026)
 - Stripping: Bóc tách
   Ngữ cảnh: Thu hồi vật liệu: bóc tách/tháo bỏ lớp hoặc bộ phận theo câu; bỏ bớt trang bị để giảm khối lượng: lược bỏ/tháo bớt; trang phục: cởi bỏ.
-- Structural Salvage: Salvage cấu trúc tàu
+- Structural Salvage: Tái chế cấu trúc tàu
 - Sub-capital: Tàu cận chủ lực
   Ngữ cảnh: Rút gọn ≤1,5 lần (chốt 26/11/2026)
 - Suede: Da lộn
